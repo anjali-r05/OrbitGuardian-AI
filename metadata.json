@@ -1,0 +1,6 @@
+{
+  "name": "ORBITGUARDIAN AI",
+  "description": "Protecting Space Infrastructure Through Predictive Mission Intelligence. Real-time satellite intelligence, predictive mission analytics, and AI decision support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
